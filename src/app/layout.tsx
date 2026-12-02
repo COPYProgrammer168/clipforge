@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/sonner";
+import { SiteAnimations } from "@/components/site/animations";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -49,6 +50,11 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable} dark h-full antialiased`}
     >
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js')",
+          }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
@@ -61,6 +67,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full bg-background text-foreground grain">
+        <SiteAnimations />
         <TooltipProvider>
           {children}
           <Toaster position="bottom-right" theme="dark" />

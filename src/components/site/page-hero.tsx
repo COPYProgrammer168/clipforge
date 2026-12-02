@@ -22,8 +22,14 @@ export function PageHero({
   secondaryLabel?: string;
 }) {
   return (
-    <section className="relative overflow-hidden pb-14 pt-14 sm:pt-20">
-      <div className="lime-glow pointer-events-none absolute inset-x-0 top-0 h-[520px] opacity-70" />
+    <section
+      data-parallax-section
+      className="relative overflow-hidden pb-14 pt-14 sm:pt-20"
+    >
+      <div
+        data-parallax
+        className="lime-glow pointer-events-none absolute inset-x-0 top-0 h-[520px] opacity-70"
+      />
       <div className="site-container relative">
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
           <div>
@@ -35,7 +41,10 @@ export function PageHero({
               </div>
             </Reveal>
             <Reveal delay={60}>
-              <h1 className="display text-[clamp(40px,6.4vw,76px)] leading-[0.96]">
+              <h1
+                data-hero-title
+                className="display text-[clamp(40px,6.4vw,76px)] leading-[0.96]"
+              >
                 {title}
               </h1>
             </Reveal>

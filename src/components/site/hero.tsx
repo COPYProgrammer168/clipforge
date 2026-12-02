@@ -14,8 +14,14 @@ const capabilities = [
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden pb-10 pt-12 sm:pt-16">
-      <div className="lime-glow pointer-events-none absolute inset-x-0 top-0 h-[680px]" />
+    <section
+      data-parallax-section
+      className="relative overflow-hidden pb-10 pt-12 sm:pt-16"
+    >
+      <div
+        data-parallax
+        className="lime-glow pointer-events-none absolute inset-x-0 top-0 h-[680px]"
+      />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(242,245,238,0.035)_1px,transparent_1px)] bg-[size:120px_100%] opacity-60 [mask-image:linear-gradient(to_bottom,black,transparent_75%)]"

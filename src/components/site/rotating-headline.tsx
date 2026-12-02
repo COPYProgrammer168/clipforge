@@ -47,7 +47,9 @@ export function RotatingHeadline({
 
   return (
     <h1 className="display mx-auto text-center text-[clamp(40px,7.2vw,86px)] leading-[0.96]">
-      <span className="block text-white">Turn any footage into</span>
+      <span data-hero-title className="block text-white">
+        Turn any footage into
+      </span>
       <span className="relative mt-2 block sm:mt-3">
         <span
           ref={measureWrap}
@@ -91,7 +93,7 @@ export function RotatingHeadline({
           />
         </span>
       </span>
-      <span className="mt-1 block text-white sm:mt-2">
+      <span data-hero-title className="mt-1 block text-white sm:mt-2">
         One<span className="text-lime">.</span> pass.
       </span>
     </h1>
